@@ -130,11 +130,11 @@ Imagine standing at `A` and facing `B`:
 
 ### Practice
 
-| Order | Problem | What you will practice |
-| --- | --- | --- |
-| 1 | [CSES — Point Location Test](https://cses.fi/problemset/task/2189) | Classifying a point as left, right, or on a directed line |
-| 2 | [AtCoder ABC181 C — Collinearity](https://atcoder.jp/contests/abc181/tasks/abc181_c) | Finding whether any three points lie on one line |
-| 3 | [AtCoder ABC224 C — Triangle?](https://atcoder.jp/contests/abc224/tasks/abc224_c) | Counting triples that form triangles with positive area |
+| Order | Problem | What you will practice | C++ solution |
+| --- | --- | --- | --- |
+| 1 | [CSES — Point Location Test](https://cses.fi/problemset/task/2189) | Classifying a point as left, right, or on a directed line | [E05 — Point Location Test](E05%20-%20Point%20Location%20Test.cpp) |
+| 2 | [AtCoder ABC181 C — Collinearity](https://atcoder.jp/contests/abc181/tasks/abc181_c) | Finding whether any three points lie on one line | — |
+| 3 | [AtCoder ABC224 C — Triangle?](https://atcoder.jp/contests/abc224/tasks/abc224_c) | Counting triples that form triangles with positive area | — |
 
 **Milestone complete when:** you can use the sign of the cross product for orientation, zero for collinearity, and its magnitude for area.
 
