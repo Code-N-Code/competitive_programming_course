@@ -138,13 +138,43 @@ Imagine standing at `A` and facing `B`:
 
 **Milestone complete when:** you can use the sign of the cross product for orientation, zero for collinearity, and its magnitude for area.
 
+## Milestone 5 — Lines and segments
+
+### Concepts to learn
+
+- Distinguish an infinite line from a segment, which includes only the points between its endpoints.
+- Check whether a point lies on a segment using collinearity and inclusive coordinate bounds:
+
+```text
+P lies on segment AB when:
+    cross(A, B, P) == 0
+    min(A.x, B.x) <= P.x <= max(A.x, B.x)
+    min(A.y, B.y) <= P.y <= max(A.y, B.y)
+```
+
+- Use `min` and `max` so the check works regardless of endpoint order, including vertical segments.
+- Two segments intersect if they share at least one point: crossing, endpoint touching, and collinear overlap all count.
+- First check whether any endpoint lies on the other segment. This handles touching and overlap.
+- Otherwise, a strict crossing requires both pairs of endpoints to lie on opposite sides of the other segment's line.
+- Calculate the four orientation signs for `ABC`, `ABD`, `CDA`, and `CDB`. A strict crossing occurs when `o1 * o2 < 0 && o3 * o4 < 0`, where each orientation is `-1`, `0`, or `1`.
+- Collinearity alone does not imply intersection: segments on the same line may have a gap between them.
+- Answer each intersection query in `O(1)` time using integer arithmetic.
+
+### Practice
+
+| Order | Problem | What you will practice | C++ solution |
+| --- | --- | --- | --- |
+| 1 | [CSES — Line Segment Intersection](https://cses.fi/problemset/task/2190) | Combining orientation and point-on-segment checks, including touching and overlap | [E08 — Line Segment Intersection](E08%20-%20Line%20Segment%20Intersection.cpp) |
+| 2 | [Aizu CGL_2_B — Intersection](https://judge.u-aizu.ac.jp/onlinejudge/description.jsp?id=CGL_2_B&lang=en) | Applying the same intersection algorithm on another judge | — |
+
+**Milestone complete when:** you can distinguish a line from a segment and correctly handle crossings, endpoint touching, overlapping segments, and collinear segments with a gap.
+
 ## Where we go next
 
 The course will continue building on these foundations. The next milestones will cover:
 
 | Milestone | Topics |
 | --- | --- |
-| 5 — Lines and segments | Points on segments, parallel lines, and segment intersection |
 | 6 — Projections and distances | Projecting a point onto a line, reflection, and distance to a line or segment |
 | 7 — Polygons | Shoelace formula, polygon orientation, and point-in-polygon tests |
 | 8 — Convex hull | Convexity, building a hull, and handling collinear boundary points |
